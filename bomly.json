@@ -1,19 +1,19 @@
 {
-    "version": "0.30.1",
+    "version": "0.30.2",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_windows_amd64.zip",
+            "url": "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.2/bomly_0.30.2_windows_amd64.zip",
             "bin": [
                 "bomly.exe"
             ],
-            "hash": "3cc8dc18af63ceda14c64969aff561a8432fc31829e2b33cce783bb7e341db9d"
+            "hash": "845a50db491cab047f8d1b20ae7329fb2c229a80fcd9b838acfdb78c8e4c43e9"
         },
         "arm64": {
-            "url": "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.1/bomly_0.30.1_windows_arm64.zip",
+            "url": "https://github.com/bomly-dev/bomly-cli/releases/download/v0.30.2/bomly_0.30.2_windows_arm64.zip",
             "bin": [
                 "bomly.exe"
             ],
-            "hash": "57616eb2a6c1f5c4c9dac496e287241004ad51a5b4d1099e68f79dae7665917d"
+            "hash": "cc4b98c0dcf0a08d7e41a3aabd1a97add36c792ebcd16b41ea1eae40c7278d87"
         }
     },
     "homepage": "https://bomly.dev/cli",
